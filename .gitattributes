@@ -1,0 +1,2 @@
+*.dart linguist-language=Dart
+*.py linguist-language=Python
