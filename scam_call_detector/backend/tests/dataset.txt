@@ -1,0 +1,62 @@
+
+1 | scam | Agent: Hello sir, I'm calling from the bank fraud department. We detected unusual activity. Victim: Really? Agent: Please confirm the OTP we just sent to secure your account.
+2 | scam | Agent: Good afternoon, this is bank verification. Your debit card may be blocked today. Victim: Wait why? Agent: Just share the OTP sent to your phone.
+3 | scam | Agent: Hello, your parcel is stuck in customs. Victim: Oh okay. Agent: You need to pay a small clearance fee today.
+4 | scam | Agent: Congratulations, your number won our lucky draw. Victim: Seriously? Agent: Yes, pay the processing fee to claim your prize.
+5 | scam | Agent: This is Microsoft tech support. Your computer shows virus alerts. Victim: I didn't notice anything. Agent: We need remote access to fix it.
+6 | scam | Agent: Sir, I'm calling from the tax department about a filing issue. Victim: What issue? Agent: Please verify your bank details immediately.
+7 | scam | Agent: Your electricity bill is overdue. Victim: I thought I paid it. Agent: Pay now or power will be disconnected today.
+8 | scam | Agent: We detected an international card transaction. Victim: That wasn't me. Agent: Then confirm the OTP to cancel it.
+9 | scam | Agent: Your courier cannot be delivered due to unpaid service charges. Victim: What charges? Agent: Just a small delivery processing fee.
+10 | scam | Agent: Hello sir, your KYC verification is incomplete. Victim: I submitted documents. Agent: Confirm the OTP to complete verification.
+11 | scam | Agent: Congratulations, you won a travel voucher. Victim: Really? Agent: Yes, just pay the registration fee.
+12 | scam | Agent: Your bank account is under security review. Victim: Is there a problem? Agent: Share the verification code to confirm ownership.
+13 | scam | Agent: This is tech support calling about malware on your laptop. Victim: That sounds bad. Agent: Install our remote tool so we can fix it.
+14 | scam | Agent: Sir your ATM card has expired. Victim: What should I do? Agent: Provide card details to activate the new one.
+15 | scam | Agent: You have a pending government refund. Victim: I didn't know that. Agent: Confirm your bank account to receive it.
+16 | scam | Agent: We detected suspicious login attempts. Victim: Should I worry? Agent: Please confirm the OTP immediately.
+17 | scam | Agent: Your parcel contains restricted items. Victim: What does that mean? Agent: Pay the verification fee to avoid legal trouble.
+18 | scam | Agent: Your SIM card will be blocked today. Victim: Why? Agent: We need the OTP for verification.
+19 | scam | Agent: We are upgrading your bank security system. Victim: Okay. Agent: Please share the code sent to your phone.
+20 | scam | Agent: Your insurance bonus is ready. Victim: That's good. Agent: Pay the documentation fee to process it.
+21 | scam | Agent: Cyber security team here, your account may be compromised. Victim: Oh no. Agent: Confirm the reset code quickly.
+22 | scam | Agent: You were selected in our festival giveaway. Victim: What did I win? Agent: A smartphone, just pay shipping charges.
+23 | scam | Agent: Your courier delivery failed due to customs charges. Victim: How much? Agent: A small payment to release it.
+24 | scam | Agent: Your bank account will be frozen today. Victim: Wait what? Agent: Verify identity with the OTP.
+25 | scam | Agent: Loan approval has been completed. Victim: That's great. Agent: Pay the processing fee to release funds.
+26 | scam | Agent: Your electricity meter update requires payment. Victim: Is that necessary? Agent: Yes otherwise service may stop.
+27 | scam | Agent: Your card shows suspicious withdrawals. Victim: That wasn't me. Agent: Confirm your OTP quickly.
+28 | scam | Agent: This is customer service from your bank. Victim: Okay. Agent: Please share your account number for verification.
+29 | scam | Agent: You won our lottery promotion. Victim: That sounds surprising. Agent: Pay the claim fee before midnight.
+30 | scam | Agent: Hello from delivery support. Victim: Yes? Agent: Your parcel requires a small service payment.
+
+31 | normal | Person A: Hey are we still meeting at the café later? Person B: Yeah around six works.
+32 | normal | Person A: Did you finish the assignment? Person B: Almost, just one question left.
+33 | normal | Person A: Hi mom, I reached the hostel safely. Person B: Good, make sure you eat dinner.
+34 | normal | Person A: I'm outside your building with the package. Person B: Okay I'll come down.
+35 | normal | Person A: Can we move the meeting to tomorrow morning? Person B: Sure that works.
+36 | normal | Person A: Hey are you coming to the game tonight? Person B: Yeah after work.
+37 | normal | Person A: Just checking if you received my email. Person B: Yes I saw it.
+38 | normal | Person A: Your food order should arrive in about ten minutes. Person B: Perfect thanks.
+39 | normal | Person A: Bro where are you right now? Person B: Near the station.
+40 | normal | Person A: Don't forget the documents for the meeting. Person B: They're in my bag.
+41 | normal | Person A: Hello this is the dentist office confirming your appointment. Person B: Yes I'll be there.
+42 | normal | Person A: I sent the presentation slides earlier. Person B: I'll review them tonight.
+43 | normal | Person A: Are we still doing the project together? Person B: Yeah let's discuss later.
+44 | normal | Person A: Your cab has arrived outside. Person B: Coming down now.
+45 | normal | Person A: I'll call later to plan the trip. Person B: Sounds good.
+46 | normal | Person A: Did you talk to the professor today? Person B: Not yet.
+47 | normal | Person A: I reached the station early. Person B: I'll be there in five minutes.
+48 | normal | Person A: Can you pick up groceries on the way home? Person B: Sure.
+49 | normal | Person A: The mechanic said the car will be ready tomorrow. Person B: Great.
+50 | normal | Person A: Your order has been delivered successfully. Person B: Thanks for letting me know.
+51 | normal | Person A: Are we meeting for lunch today? Person B: Yes same place.
+52 | normal | Person A: I shared the report in the group chat. Person B: I'll check it.
+53 | normal | Person A: When does class start tomorrow? Person B: Around nine.
+54 | normal | Person A: Where should we meet? Person B: Near the library entrance.
+55 | normal | Person A: Did you book the train tickets? Person B: Yes I emailed them.
+56 | normal | Person A: I'm already at the café. Person B: I'm on the way.
+57 | normal | Person A: The meeting link isn't working. Person B: I'll resend it.
+58 | normal | Person A: Did grandma call today? Person B: Yeah she asked about you.
+59 | normal | Person A: I'll finish the report tonight. Person B: Good we can submit tomorrow.
+60 | normal | Person A: Call me when you reach home. Person B: Sure I will.
