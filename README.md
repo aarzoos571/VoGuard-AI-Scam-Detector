@@ -22,7 +22,7 @@ Audio Input → Speech-to-Text (Whisper) → NLP Processing → Risk Scoring →
 - Tools: Git, GitHub
 
 ## Project Structure
-VoGuard/
+VoGuard/  \n
 ├── backend/                # FastAPI backend server
 ├── frontend_app/          # Flutter mobile application
 ├── README.md
